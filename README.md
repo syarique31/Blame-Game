@@ -54,18 +54,18 @@ Now the file included that we needed to download is challenge.zip. The file that
 
 ---------------------------------------------------------------------------------------------------------
 
-
+```
 (base) syariquesyahrizal@Syariques-MacBook-Pro ~ % cd Downloads/drop-in
 (base) syariquesyahrizal@Syariques-MacBook-Pro drop-in % ls
 message.py
 
-
+```
 ------------------------------------------------------------------------------------------
 
 Based from my previous learning of GIt log, and to find the flag, we need to figure out who made the commits on the file message.py, we simply write: 
 
 ------------------------------------------------------------------------------------------
-
+```
 (base) syariquesyahrizal@Syariques-MacBook-Pro drop-in % git log message.py
 commit 9ae3e1bc67ad0143c611c5f65399b79850d20983
 Author: picoCTF{@sk_th3_1nt3rn_b64c4705} <ops@picoctf.com>
@@ -78,7 +78,7 @@ Author: picoCTF <ops@picoctf.com>
 Date:   Sat Mar 9 21:09:01 2024 +0000
 
     create top secret project
-
+```
 ------------------------------------------------------------------------------------------
 
 The author that seems to have made the change is picoCTF{@sk_th3_1nt3rn_b64c4705}, which is the flag 
