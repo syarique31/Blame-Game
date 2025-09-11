@@ -16,6 +16,8 @@ I approached this challenge by figuring out which user had made the incorrect ch
 
 ------------------------------------------------------------------------------------------
 
+
+```
 (base) syariquesyahrizal@Syariques-MacBook-Pro drop-in % git log
 commit 8cc3930896bb01ae046bc08c382bd30772918ff5 (HEAD -> master)
 Author: picoCTF <ops@picoctf.com>
@@ -40,7 +42,7 @@ Author: picoCTF <ops@picoctf.com>
 Date:   Sat Mar 9 21:09:06 2024 +0000
 
     important business work
-
+```
 
 ---------------------------------------------------------------------------------------------------------
 
