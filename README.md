@@ -46,11 +46,9 @@ Date:   Sat Mar 9 21:09:06 2024 +0000
 
 ---------------------------------------------------------------------------------------------------------
 
-Git log is a great tool for checking changes to a source code without hassle. It doesnt need to be involved blaming one another for a mistake they made, instead its seen as a way to find out what this person doesnt know, and how we can help that person
-know, because its a learning process, that a competition. That's why I admired for the company i worked as they were heavy on helping each other and funny banter of blaning that person for a simple mistake. 
+git log is a great tool for reviewing changes to source code without hassle. It isn’t about blaming someone for a mistake; instead, it helps identify gaps in knowledge and creates opportunities to support team members. I really admired this mindset during my internship, where the company emphasized collaboration, learning, and even light-hearted banter when someone made a small mistake.
 
-
-Now the file included that we needed to download is challenge.zip. The file that apepared after unzziping was drop-in, with an addiotnal file message.py. Instantly, I ran thorugh the terminal ensured I was in the right directory:
+For this challenge, we were given a file called challenge.zip. After unzipping, it revealed a folder named drop-in that contained a single file, message.py. My first step was to navigate into the directory through the terminal to confirm the file was there.
 
 ---------------------------------------------------------------------------------------------------------
 
@@ -62,7 +60,7 @@ message.py
 ```
 ------------------------------------------------------------------------------------------
 
-Based from my previous learning of GIt log, and to find the flag, we need to figure out who made the commits on the file message.py, we simply write: 
+Based on my earlier learning with git log, I knew that to find the flag I needed to identify who had committed changes to the message.py file. To do this, I simply ran:
 
 ------------------------------------------------------------------------------------------
 ```
@@ -81,7 +79,7 @@ Date:   Sat Mar 9 21:09:01 2024 +0000
 ```
 ------------------------------------------------------------------------------------------
 
-The author that seems to have made the change is picoCTF{@sk_th3_1nt3rn_b64c4705}, which is the flag 
+The commit history shows that the author who made the change is picoCTF{@sk_th3_1nt3rn_b64c4705}, which is also the flag.
     
 <img width="760" height="614" alt="Screenshot 2025-09-10 at 3 01 41 PM" src="https://github.com/user-attachments/assets/30034572-8e68-4c09-9269-815ff10d5328" />
 
