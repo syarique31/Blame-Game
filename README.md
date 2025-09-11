@@ -12,8 +12,7 @@ Someone's commits seems to be preventing the program from working. Who is it?
 Summary: 
 
 
-I approached this challenge in a way that I had to figure out a user that make the incorrect changes, and it kind of reminded me of my time during my internship, where the software development team didnt know who in the team had made the commit changes 
-on the source code. Which then make me remember a command i learned from a software dev, git log. 
+I approached this challenge by figuring out which user had made the incorrect changes. It reminded me of my internship, when the software development team once struggled to identify who had committed a change to the source code. That experience also reminded me of a useful command I learned from a developer: git log.
 
 ------------------------------------------------------------------------------------------
 
